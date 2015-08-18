@@ -1,1 +1,1 @@
-Written as code within nodes in the software TouchDesigner, creates a random cohesive wander movement, where direction change is affected by audio.
+Written as code within nodes in the software TouchDesigner, creates a random cohesive wander movement, where direction change is affected by audio. Final real time examples can be seen at  https://vimeo.com/136652972?utm_source=email&utm_medium=clip-transcode_complete-finished-20120100&utm_campaign=7701&email_id=Y2xpcF90cmFuc2NvZGVkfDI3ZWE2YzdlOGQ4NzliODcyOTNhNzhkZGI3Nzc0ODE0OTJ8MjMwOTE1NTB8MTQzOTkzMDgxOXw3NzAx
